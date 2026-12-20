@@ -1,6 +1,7 @@
 {
   "name": "maestro",
   "version": "1.0.0",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Lightweight YouTube music player with MCP integration",
   "main": "dist-electron/main.js",
   "scripts": {
